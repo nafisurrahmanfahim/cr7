@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: font1;
+    src: url(../public/font/k72.ca.har);
+}
+
+@font-face {
+    font-family: font2;
+    src: url(../public/font/k722.ca.har);
+}
+
+body {
+    overflow-x: hidden;
+}
